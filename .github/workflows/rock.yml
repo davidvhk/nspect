@@ -25,7 +25,7 @@ jobs:
           echo "TAG=$TAG" >> $GITHUB_ENV
 
       - name: Build Rock
-        uses: canonical/craft-actions/rockcraft-pack@acd2f2e61c7563b38ba89390ca0e910fa7d2784f # v0.1.1
+        uses: canonical/craft-actions/rockcraft-pack@5d072661cd0e3a60ad1b79d6ba93db88344e2b5b # v1.1.0
         id: rockcraft
 
       - name: Log in to GHCR
